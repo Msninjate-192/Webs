@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Minecraft Classic 3D CSS</title>
+        <style>
+           body  {
+      background-color: #27F576;
+    }
+            h1  {
+      background-color: #119400;
+    }
+          h1 {
+  font-family: "Roboto Mono", monospace;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+    h2  {
+      color: #0E6900;
+    }
+          h2  {
+  font-family: "Smooch Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+           p {
+  font-family: "Roboto Mono", monospace;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+        </style>
+    </head>
+    <body>
+        <h1>Minecraft Classic 3D [Building]</h1>
+        <h2>¿De qué trata el juego?</h2>
+        <p><strong>Minecraft Classic 3D</strong> es un juego de construcción en el que puedo colocar y destruir bloques para crear lo que imagine. Me gusta porque puedo explorar and construir libremente sin tener un único objetivo</p>
+        <img src = "https://static.wikia.nocookie.net/minecraft_es_gamepedia/images/f/f1/CaveGame.jpg/revision/latest?cb=20110711205314">                                                                                    
+        <h2>Objetivo</h2>
+        <p>Construir casas, edificios y otras estructuras cada vez mejores, usando la creatividad y probando diferentes ideas dentro del juego.</p>
+        <h3>Gampley:</h3>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/Io3_ASs6Ov8?si=lnQWlJ2jN53PQf_2" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<h2>¿Por qué elegí este juego?</h2>
+        <p>Elegí este juego porque siempre me gustó Minecraft, aunque sea una versión vieja. Me parece divertido poder construir lo que quiera y usar la imaginación para crear cosas nuevas, especialmente, que muchas veces falta un poco de imaginación y creatividad.</p>
+        <h1>¿Te gustaria probarlo?</h1>
+        <h2>Minecraft Classic 3D [Building]</h2>
+        <iframe width="560" height="315" allow="fullscreen; autoplay; encrypted-media" src="https://games.construct.net/71112/latest" frameborder="0" allowfullscreen="true" msallowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true" allowpaymentrequest="false" referrerpolicy="unsafe-url" sandbox="allow-same-origin allow-forms allow-scripts allow-pointer-lock allow-orientation-lock allow-popups" scrolling="no"></iframe>
+        
+        <p>&copy; 2026 Msninjate-192. Todos los derechos reservados.</p>
+    </body>
+</html>
